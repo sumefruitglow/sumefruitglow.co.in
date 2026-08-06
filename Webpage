@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Su.Me Fruit Glow | Swami Samarth Herbal Care</title>
+
+<meta name="description" content="Su.Me Fruit Glow is an Indian Herbal Cosmetics Brand offering Natural Face Packs, Shampoo Powder, Hair Care and Personal Care Products.">
+
+<meta name="keywords" content="Herbal Cosmetics, Natural Cosmetics, Face Pack, Shampoo Powder, Herbal Hair Care, Su.Me Fruit Glow">
+
+<meta name="author" content="Swami Samarth Herbal Care">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<div class="container">
+
+<div class="logo">
+
+<img src="images/logo.png" alt="Su.Me Fruit Glow Logo">
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="manufacturing.html">Manufacturing</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<a href="contact.html" class="btn">Enquiry</a>
+
+</div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>Nature's Secret to Beautiful Skin & Healthy Hair</h1>
+
+<p>
+
+Premium Herbal Personal Care Products made with Natural Ingredients.
+
+</p>
+
+<a href="products.html" class="btn">Explore Products</a>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about">
+
+<div class="container">
+
+<div class="about-image">
+
+<img src="images/about.jpg" alt="About Us">
+
+</div>
+
+<div class="about-content">
+
+<h2>Welcome to Su.Me Fruit Glow</h2>
+
+<p>
+
+Swami Samarth Herbal Care, under the registered trademark
+<b>Su.Me Fruit Glow</b>, is dedicated to manufacturing premium herbal and
+natural personal care products.
+
+</p>
+
+<p>
+
+Our products are formulated using carefully selected botanical extracts,
+traditional herbal knowledge, and modern manufacturing practices to deliver
+safe, effective, and affordable skincare and haircare solutions.
+
+</p>
+
+<a href="about.html" class="btn">Read More</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+
+<section class="products">
+
+<div class="container">
+
+<h2>Our Products</h2>
+
+<div class="product-grid">
+
+<div class="card">
+
+<img src="images/facepack.jpg">
+
+<h3>Herbal Face Pack</h3>
+
+<p>Natural skin brightening and cleansing formula.</p>
+
+</div>
+
+<div class="card">
+
+<img src="images/shampoo.jpg">
+
+<h3>Shampoo Powder</h3>
+
+<p>Chemical-free herbal shampoo for healthy hair.</p>
+
+</div>
+
+<div class="card">
+
+<img src="images/hairoil.jpg">
+
+<h3>Hair Oil</h3>
+
+<p>Strengthens hair roots and promotes hair growth.</p>
+
+</div>
+
+<div class="card">
+
+<img src="images/soap.jpg">
+
+<h3>Herbal Soap</h3>
+
+<p>Gentle cleansing enriched with herbal extracts.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHY CHOOSE ================= -->
+
+<section class="why">
+
+<div class="container">
+
+<h2>Why Choose Us?</h2>
+
+<div class="features">
+
+<div>
+
+<i class="fa-solid fa-leaf"></i>
+
+<h3>100% Herbal</h3>
+
+<p>Made from natural ingredients.</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-award"></i>
+
+<h3>Premium Quality</h3>
+
+<p>Strict quality standards.</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-flask"></i>
+
+<h3>Research Based</h3>
+
+<p>Traditional herbs with modern science.</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-heart"></i>
+
+<h3>Chemical Conscious</h3>
+
+<p>Safe formulations for daily use.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= MANUFACTURING ================= -->
+
+<section class="manufacturing">
+
+<div class="container">
+
+<div class="left">
+
+<h2>Contract Manufacturing</h2>
+
+<p>
+
+We provide OEM & Private Label Manufacturing services for Herbal Cosmetics.
+
+</p>
+
+<ul>
+
+<li>Face Packs</li>
+
+<li>Hair Care Products</li>
+
+<li>Skin Care Products</li>
+
+<li>Private Labelling</li>
+
+<li>Custom Formulations</li>
+
+</ul>
+
+<a href="contact.html" class="btn">Partner With Us</a>
+
+</div>
+
+<div class="right">
+
+<img src="images/manufacturing.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+<div class="container">
+
+<div>
+
+<h2>100%</h2>
+
+<p>Natural Ingredients</p>
+
+</div>
+
+<div>
+
+<h2>2025</h2>
+
+<p>Established</p>
+
+</div>
+
+<div>
+
+<h2>500+</h2>
+
+<p>Happy Customers</p>
+
+</div>
+
+<div>
+
+<h2>50+</h2>
+
+<p>Product Variants (Upcoming)</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+<div class="container">
+
+<h2>Let's Build Your Herbal Brand Together</h2>
+
+<p>
+
+Whether you're looking for premium herbal cosmetics or private-label
+manufacturing, Su.Me Fruit Glow is here to help.
+
+</p>
+
+<a href="contact.html" class="btn-white">Contact Us</a>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="container footer-grid">
+
+<div>
+
+<h3>Su.Me Fruit Glow</h3>
+
+<p>
+
+Swami Samarth Herbal Care
+
+Natural • Herbal • Trusted
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#">About</a></li>
+
+<li><a href="#">Products</a></li>
+
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>
+
+Email : info@sumefruitglow.co.in
+
+</p>
+
+<p>
+
+Phone : +91 XXXXX XXXXX
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Follow Us</h3>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© 2026 Swami Samarth Herbal Care | Su.Me Fruit Glow. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
